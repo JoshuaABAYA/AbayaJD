@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #79dfdf;
+}
+
+/* Main Portfolio */
+.main {
+    width: 100%;
+    min-height: 1100px;
+    background-color: #3e6106;
+    background-color: #034b86b4;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    padding: 40px;
+}
+
+/* Social Media Icons */
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+    padding: 20px 50px;
+    background-color: #79dfdf;
+}
+
+.social-icons h2{
+    margin-top:10px;
+    color:#3e6106
+}
+
+.social-icons a {
+    font-size: 40px;
+    color: #000000;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #5122df;
+    transform: scale(1.2);
+}
+
+/* Profile Image */
+.navbar {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.navbar .logo {
+    width: 100%;
+    max-width:800px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Introduction */
+.info {
+    width: 55%;
+    margin-left: 40%;
+    padding-top: 80px;
+}
+
+.info h1 {
+    color: rgb(20, 20, 20);
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.info h1 span {
+    color: rgb(99, 224, 109);
+}
+
+.info p {
+    letter-spacing: 1px;
+    font-size: 20px;
+    line-height: 24px;
+    margin-bottom: 20px;
+}
+
+.info hr {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(77, 102, 0);
+}
+
+
+/* Education */
+.educ {
+    width: 55%;
+    margin-left: 40%;
+    margin-top: 50px;
+}
+
+.educ h2 {
+    color: rgb(20, 20, 20);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.educ ol {
+    padding-left: 30px;
+}
+
+.educ ol li {
+    color: #000300;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.educ ol li a {
+    color: #050c05;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.educ ol li a:hover {
+    color: #5122df;
+    transition: 0.3s;
+}
+
+.educ ol li p {
+    font-size: 16px;
+    margin-top: 8px;
+    line-height: 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main {
+        padding: 20px;
+    }
+
+    .social-icons {
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .social-icons a {
+        font-size: 30px;
+    }
+
+    .navbar {
+        position: relative;
+        width: 100%;
+    }
+
+    .navbar .logo {
+        width: 80%;
+        height: auto;
+    }
+
+    .info {
+        width: 100%;
+        margin-left: 0;
+        padding-top: 30px;
+    }
+
+    .info h1 {
+        font-size: 32px;
+    }
+
+    .educ {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 40px;
+    }
+
+    .educ h2 {
+        font-size: 26px;
+    }
+
+    .educ ol li {
+        font-size: 18px;
+    }
+}
